@@ -1,0 +1,9 @@
+src/
+tests/
+example/
+coverage/
+.eslintrc.json
+jest.config.ts
+tsconfig.json
+tsup.config.ts
+*.log
